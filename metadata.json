@@ -1,0 +1,5 @@
+{
+  "name": "Moto Test Report Generator",
+  "description": "A professional tool for generating, viewing, and exporting motor test reports. Features a clean interface for data entry and high-quality PDF export functionality.",
+  "requestFramePermissions": []
+}
